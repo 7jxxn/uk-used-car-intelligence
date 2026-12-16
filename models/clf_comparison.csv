@@ -1,0 +1,5 @@
+Model,Accuracy,Precision (W),Recall (W),F1-Score (W),ROC-AUC (OvR),Train Time (s),Inference Time (s),Size (MB)
+XGBoost,0.9052,0.9052,0.9052,0.9052,0.9834,26.01,0.0712,1.46
+Decision Tree,0.8895,0.8893,0.8895,0.8894,0.9609,8.75,0.041,0.74
+AdaBoost,0.872,0.8713,0.872,0.8715,0.9228,148.62,0.1741,0.2
+Logistic Regression,0.8632,0.8636,0.8632,0.8634,0.9683,14.09,0.0362,0.02

@@ -1,0 +1,6 @@
+Model,CV MAE (log),MAE,MSE,RMSE,R2,Train Time (s),Inference Time (s),Model Size (MB),Best Params
+XGBoost,0.0642,1397.19,14868409.61,3855.96,0.8487,57.35,0.1069,5.64,"{'model__colsample_bytree': np.float64(0.7428600453765822), 'model__learning_rate': np.float64(0.12763327094232793), 'model__max_depth': 8, 'model__n_estimators': 457, 'model__subsample': np.float64(0.9165996316800473)}"
+Random Forest,0.0673,1441.87,15200532.78,3898.79,0.8453,138.51,0.1548,449.12,"{'model__n_estimators': 200, 'model__min_samples_leaf': 2, 'model__max_depth': 20}"
+Decision Tree,0.0771,1573.65,15880975.27,3985.09,0.8383,20.59,0.0367,0.97,"{'model__min_samples_split': 20, 'model__min_samples_leaf': 5, 'model__max_depth': None}"
+Linear Regression,0.1079,1922.01,14042173.85,3747.29,0.8571,3.4,0.0335,0.02,{'model__fit_intercept': True}
+AdaBoost,0.1088,2154.68,21701931.56,4658.53,0.7791,775.99,0.4706,1.37,"{'model__n_estimators': 150, 'model__learning_rate': 0.05}"

@@ -1,0 +1,3 @@
+Algorithm,Clusters (K),Silhouette,Davies-Bouldin,Calinski-Harabasz,Time (s)
+K-Means++,2,0.218,1.8046,922.83,0.03
+Hierarchical (Ward),2,0.1825,2.0463,729.36,0.38

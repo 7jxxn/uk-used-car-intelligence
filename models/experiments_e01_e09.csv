@@ -1,0 +1,20 @@
+Exp,Variant,Metric,Value
+E01: Missing Values,SimpleImputer (median),5-Fold MAE (£),1209.02 ± 17.68
+E01: Missing Values,SimpleImputer (mean),5-Fold MAE (£),1206.87 ± 15.64
+E02: Outliers,Retain Raw Outliers,5-Fold MAE (£),1886.1 ± 14.36
+E02: Outliers,IQR Winsorization (1.5x),5-Fold MAE (£),1854.4 ± 16.09
+E03: Scaling,Scaler: none,5-Fold MAE (£),1886.1 ± 14.36
+E03: Scaling,Scaler: standard,5-Fold MAE (£),1886.1 ± 14.36
+E03: Scaling,Scaler: minmax,5-Fold MAE (£),1885.43 ± 15.22
+E04: Features,Original Features (9 cols),5-Fold MAE (£),1212.11 ± 23.29
+E04: Features,With Engineered Features (12 cols),5-Fold MAE (£),1209.02 ± 17.68
+E05: PCA,Without PCA,5-Fold MAE (£),1886.1 ± 14.36
+E05: PCA,With PCA (0.95 variance),5-Fold MAE (£),2240.7 ± 24.33
+E06: Model Tuning,XGBoost (Default),5-Fold MAE (£),1209.02 ± 17.68
+E06: Model Tuning,"XGBoost (Tuned: depth=7, lr=0.08, n=300)",5-Fold MAE (£),1138.66 ± 16.13
+E07: Ensemble,Single Decision Tree (depth=6),5-Fold MAE (£),2328.71 ± 27.73
+E07: Ensemble,"AdaBoost (50 trees, depth=6)",5-Fold MAE (£),2098.46 ± 57.59
+E08: Initialization,"K-Means (random, 3 runs)",Silhouette / Inertia,0.2200 / 30214
+E08: Initialization,"K-Means (k-means++, 3 runs)",Silhouette / Inertia,0.2201 / 30214
+E09: Clustering,K-Means++ (K=2),Silhouette Score,0.2202
+E09: Clustering,Hierarchical Ward (K=2),Silhouette Score,0.1643
